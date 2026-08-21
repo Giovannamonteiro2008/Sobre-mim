@@ -1,6 +1,6 @@
 <h3 align="center">Esse perfil é dedicado a projetos focados em Análise de dados, utilizando o Power BI, Python e SQL</h3>
 
-Atuo há 2 anos com dados, desenvolvendo uma visão analítica voltada para a interpretação de informações, acompanhamento de indicadores e apoio à tomada de decisões.
+📈Atuo há 2 anos com dados, desenvolvendo uma visão analítica voltada para a interpretação de informações, acompanhamento de indicadores e apoio à tomada de decisões.
 
 Busco ampliar minha experiência através de novos desafios e empresas, unindo Gestão de Projetos, Power BI, Python, SQL e Inteligência Artificial para desenvolver soluções cada vez mais estratégicas.
 
